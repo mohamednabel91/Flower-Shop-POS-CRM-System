@@ -93,6 +93,6 @@ This public repository is for portfolio documentation and screenshots only. Sour
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
 [![GitHub](https://img.shields.io/badge/GitHub-mohamednabel91-181717?style=flat&logo=github)](https://github.com/mohamednabel91)
 
-© 2026 Mohamed Nabil. All rights reserved.
+© 2026 Mohamed Nabel. All rights reserved.
 
 ---
