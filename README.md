@@ -85,14 +85,13 @@ This is an independent learning project inspired by real retail requirements. It
 
 This public repository is for portfolio documentation and screenshots only. Source code, executable files and operational data are not distributed.
 
-## 👨‍💻 Author
+## Contact
 
-**Mohamed Nabel**  
-*Procurement Professional*
+For a demo, custom workflow automation or commercial inquiries:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
-[![GitHub](https://img.shields.io/badge/GitHub-mohamednabel91-181717?style=flat&logo=github)](https://github.com/mohamednabel91)
+- **Author:** Mohamed Nabel - Procurement, Operations & Python Application Development
+- **LinkedIn:** [Mohamed Abdeldayem](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
+- **GitHub:** [mohamednabel91](https://github.com/mohamednabel91)
+- **Location:** Kuwait (GCC & remote inquiries welcome)
 
 © 2026 Mohamed Nabel. All rights reserved.
-
----
