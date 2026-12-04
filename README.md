@@ -1,6 +1,6 @@
 # Flower Shop POS & Customer Order Management System
 
-**Version 3.0.1 | Python Desktop Application | Closed-source portfolio showcase**
+Version 3.0.1 | Python Desktop Application | Closed-source portfolio showcase
 
 I developed this project while learning Python, following discussions with a flower shop professional about everyday retail operations and custom customer orders. The aim was to turn practical business requirements into a desktop application, rather than build a generic inventory-based POS.
 
@@ -87,11 +87,11 @@ This public repository is for portfolio documentation and screenshots only. Sour
 
 ## 👨‍💻 Author
 
-**Mohamed Nabil**  
+**Mohamed Nabel**  
 *Procurement Professional*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
-[![GitHub](https://img.shields.io/badge/GitHub-MidoNabil91-181717?style=flat&logo=github)](https://github.com/MidoNabil91)
+[![GitHub](https://img.shields.io/badge/GitHub-mohamednabel91-181717?style=flat&logo=github)](https://github.com/mohamednabel91)
 
 © 2026 Mohamed Nabil. All rights reserved.
 
